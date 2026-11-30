@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+body { @apply bg-slate-50 text-slate-800 antialiased; }
+
+@media print {
+  body { background: #fff; }
+  .no-print { display: none !important; }
+  @page { margin: 14mm; }
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tinh-thue-viet-nam.vercel.app/sitemap.xml

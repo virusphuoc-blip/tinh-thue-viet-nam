@@ -1,0 +1,162 @@
+{
+  "meta": {
+    "updatedAt": "2026-11-30",
+    "taxYear": 2026,
+    "note": "Mọi mức thuế suất, giảm trừ, hạn mức, tỷ lệ % của ứng dụng nằm trong file này. Khi luật thay đổi chỉ cần sửa file này."
+  },
+  "sources": {
+    "luatTncn": { "label": "Luật Thuế thu nhập cá nhân số 109/2025/QH15 (sửa đổi bởi Luật 09/2026/QH16)", "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/24/109signed-17692403594311667615452.pdf" },
+    "nq110": { "label": "Nghị quyết 110/2025/UBTVQH15 về mức giảm trừ gia cảnh", "url": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Nghi-quyet-110-2025-UBTVQH15-muc-giam-tru-gia-canh-thue-thu-nhap-ca-nhan-665865.aspx" },
+    "luongCoSo": { "label": "Nghị định 161/2026/NĐ-CP — lương cơ sở 2.530.000 đồng từ 01/7/2026 (BHXH Việt Nam)", "url": "https://baohiemxahoi.gov.vn/tintuc/Pages/chinh-sach-ho-tro-nguoi-lao-dong-tu-quy-bhtn.aspx?CateID=0&ItemID=26780&OtItem=date" },
+    "nd68": { "label": "Nghị định 68/2026/NĐ-CP về chính sách thuế, quản lý thuế đối với hộ kinh doanh, cá nhân kinh doanh", "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-68-2026-nd-cp-quy-dinh-ve-chinh-sach-thue-quan-ly-thue-voi-ho-kinh-doanh-119260306102906789.htm" },
+    "nd141": { "label": "Nghị định 141/2026/NĐ-CP — nâng ngưỡng doanh thu không chịu thuế lên 01 tỷ đồng", "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-so-141-2026-nd-cp-nang-nguong-doanh-thu-khong-phai-chiu-thue-len-1-ty-dong-119260504154326455.htm" },
+    "nq43": { "label": "Nghị quyết 43/2026/QH16 — giảm 30% thuế TNCN từ kinh doanh, thuế TNDN năm 2026–2027", "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-43-2026-qh16-ve-giam-thue-thu-nhap-ca-nhan-thue-thu-nhap-doanh-nghiep-119260830184758301.htm" },
+    "nd398": { "label": "Nghị định 398/2026/NĐ-CP quy định chi tiết Nghị quyết 43/2026/QH16", "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-398-2026-nd-cp-ve-giam-thue-thu-nhap-ca-nhan-thue-thu-nhap-doanh-nghiep-doi-voi-ca-nhan-va-doanh-nghiep-119261031044659307.htm" },
+    "giamGtgt": { "label": "Nghị quyết 204/2025/QH15, Nghị định 174/2025/NĐ-CP — giảm 20% mức tỷ lệ % tính thuế GTGT đến hết 31/12/2026", "url": "https://xaydungchinhsach.chinhphu.vn/truong-hop-duoc-giam-thue-gtgt-ho-kinh-doanh-lap-hoa-don-ke-khai-thue-nhu-the-nao-119260423055529827.htm" },
+    "luatDat": { "label": "Luật Thuế sử dụng đất phi nông nghiệp số 48/2010/QH12", "url": "https://vanban.chinhphu.vn/default.aspx?docid=96038&pageid=27160" },
+    "tt153": { "label": "Thông tư 153/2011/TT-BTC hướng dẫn thuế sử dụng đất phi nông nghiệp", "url": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Thong-tu-153-2011-TT-BTC-huong-dan-thue-su-dung-dat-phi-nong-nghiep-132319.aspx" },
+    "hanNopDat": { "label": "Lưu ý nộp thuế sử dụng đất phi nông nghiệp năm 2026 (Cổng TTĐT Chính phủ – Thủ đô Hà Nội)", "url": "https://thanglong.chinhphu.vn/nop-thue-su-dung-dat-phi-nong-nghiep-nam-2026-nguoi-dan-can-luu-y-gi-103261015142055713.htm" },
+    "nd10": { "label": "Nghị định 10/2022/NĐ-CP về lệ phí trước bạ (văn bản hợp nhất 33/VBHN-BTC năm 2025)", "url": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Van-ban-hop-nhat-33-VBHN-BTC-2025-Nghi-dinh-le-phi-truoc-ba-670744.aspx" },
+    "nd175": { "label": "Nghị định 175/2025/NĐ-CP sửa đổi quy định về lệ phí trước bạ (từ 01/7/2025)", "url": "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-175-2025-nd-cp-sua-doi-bo-sung-quy-dinh-ve-le-phi-truoc-ba-119250701125109117.htm" },
+    "nd51": { "label": "Nghị định 51/2025/NĐ-CP — ô tô điện chạy pin lệ phí trước bạ lần đầu 0% đến 28/02/2027", "url": "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-51-2025-nd-cp-sua-doi-bo-sung-quy-dinh-ve-le-phi-truoc-ba-119250302081211221.htm" },
+    "nd202": { "label": "Nghị định 202/2026/NĐ-CP — ô tô điện chạy pin 0% đến hết 31/12/2030 (hiệu lực 01/3/2027)", "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-202-2026-nd-cp-469730.htm" },
+    "luatTndn": { "label": "Luật Thuế thu nhập doanh nghiệp số 67/2025/QH15", "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/6/45557/57755-1-2025965-96667-2025-qh15.pdf" },
+    "luatQlt": { "label": "Luật Quản lý thuế số 108/2025/QH15 (hiệu lực 01/7/2026)", "url": "https://congbao.chinhphu.vn/van-ban/luat-so-108-2025-qh15-468670.htm" },
+    "nd310": { "label": "Nghị định 310/2025/NĐ-CP sửa đổi Nghị định 125/2020/NĐ-CP về xử phạt vi phạm hành chính thuế, hóa đơn", "url": "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-310-2025-nd-cp-sua-doi-bo-sung-quy-dinh-xu-phat-vi-pham-hanh-chinh-ve-thue-hoa-don-119251209114648204.htm" },
+    "gdt": { "label": "Cổng thông tin điện tử ngành Thuế (gdt.gov.vn)", "url": "https://www.gdt.gov.vn" },
+    "mof": { "label": "Cổng thông tin điện tử Bộ Tài chính (mof.gov.vn)", "url": "https://www.mof.gov.vn" },
+    "etax": { "label": "Thuế điện tử – eTax (thuedientu.gdt.gov.vn)", "url": "https://thuedientu.gdt.gov.vn" }
+  },
+  "pit": {
+    "effective": "Áp dụng từ kỳ tính thuế năm 2026",
+    "sourceKeys": ["luatTncn", "nq110", "luongCoSo"],
+    "brackets": [
+      { "level": 1, "upToMonthly": 10000000, "rate": 0.05 },
+      { "level": 2, "upToMonthly": 30000000, "rate": 0.10 },
+      { "level": 3, "upToMonthly": 60000000, "rate": 0.20 },
+      { "level": 4, "upToMonthly": 100000000, "rate": 0.30 },
+      { "level": 5, "upToMonthly": null, "rate": 0.35 }
+    ],
+    "deductions": { "selfMonthly": 15500000, "dependentMonthly": 6200000 },
+    "insurance": {
+      "employeeRates": { "bhxh": 0.08, "bhyt": 0.015, "bhtn": 0.01 },
+      "capMultiple": 20,
+      "baseSalaryPeriods": [
+        { "id": "h1-2026", "label": "01/01/2026 – 30/6/2026", "fromMonth": 1, "toMonth": 6, "baseSalary": 2340000, "source": "Nghị định 73/2024/NĐ-CP" },
+        { "id": "h2-2026", "label": "Từ 01/7/2026", "fromMonth": 7, "toMonth": 12, "baseSalary": 2530000, "source": "Nghị định 161/2026/NĐ-CP" }
+      ],
+      "defaultPeriodId": "h2-2026",
+      "regionalMinWages": [
+        { "id": "I", "label": "Vùng I", "wage": 5310000 },
+        { "id": "II", "label": "Vùng II", "wage": 4730000 },
+        { "id": "III", "label": "Vùng III", "wage": 4140000 },
+        { "id": "IV", "label": "Vùng IV", "wage": 3700000 }
+      ],
+      "regionalMinWageSource": "Nghị định 293/2025/NĐ-CP (từ 01/01/2026)",
+      "rateSources": "BHXH 8% (Điều 33 Luật BHXH 2024); BHYT 1,5% (Nghị định 188/2025/NĐ-CP); BHTN 1% (Luật Việc làm 2025, Nghị định 374/2025/NĐ-CP)"
+    }
+  },
+  "household": {
+    "effective": "Áp dụng cho kỳ tính thuế năm 2026 (thuế khoán và lệ phí môn bài đã bỏ từ 01/01/2026)",
+    "sourceKeys": ["nd68", "nd141", "luatTncn", "nq43", "nd398", "giamGtgt"],
+    "revenueThreshold": 1000000000,
+    "ratioMethodMaxRevenue": 3000000000,
+    "profitMethodRates": [
+      { "upToRevenue": 3000000000, "rate": 0.15, "label": "Doanh thu năm trên 1 tỷ đến 3 tỷ đồng" },
+      { "upToRevenue": 50000000000, "rate": 0.17, "label": "Doanh thu năm trên 3 tỷ đến 50 tỷ đồng" },
+      { "upToRevenue": null, "rate": 0.20, "label": "Doanh thu năm trên 50 tỷ đồng" }
+    ],
+    "vatReduction": { "factor": 0.8, "percentOff": 20, "validThrough": "2026-12-31", "note": "Không áp dụng cho viễn thông, tài chính, ngân hàng, chứng khoán, bảo hiểm, kinh doanh bất động sản, sản phẩm kim loại, khai khoáng (trừ than), hàng hóa dịch vụ chịu thuế tiêu thụ đặc biệt (trừ xăng)." },
+    "pitReduction": { "percentOff": 30, "maxRevenue": 10000000000, "years": [2026, 2027] },
+    "sectors": [
+      { "id": "goods", "label": "Phân phối, cung cấp hàng hóa (bán buôn, bán lẻ)", "vatRate": 0.01, "pitRate": 0.005, "vatReductionEligible": true },
+      { "id": "service", "label": "Dịch vụ, xây dựng không bao thầu nguyên vật liệu", "vatRate": 0.05, "pitRate": 0.02, "vatReductionEligible": true },
+      { "id": "production", "label": "Sản xuất, vận tải, dịch vụ có gắn với hàng hóa (ăn uống...), xây dựng có bao thầu nguyên vật liệu", "vatRate": 0.03, "pitRate": 0.015, "vatReductionEligible": true },
+      { "id": "digital", "label": "Sản phẩm, dịch vụ nội dung thông tin số (giải trí, trò chơi điện tử, phim, ảnh, nhạc, quảng cáo số)", "vatRate": 0.05, "pitRate": 0.05, "vatReductionEligible": true },
+      { "id": "asset-rental", "label": "Cho thuê tài sản (không phải bất động sản)", "vatRate": 0.05, "pitRate": 0.05, "vatReductionEligible": true },
+      { "id": "property-rental", "label": "Cho thuê bất động sản (trừ kinh doanh lưu trú)", "vatRate": 0.05, "pitRate": 0.05, "vatReductionEligible": false, "ratioOnly": true },
+      { "id": "agent", "label": "Đại lý bảo hiểm, đại lý xổ số, bán hàng đa cấp", "vatRate": null, "pitRate": 0.05, "vatReductionEligible": false, "vatNote": "Hoa hồng đại lý bảo hiểm, xổ số, bán hàng đa cấp không kê khai thuế GTGT theo tỷ lệ này (Phụ lục I Thông tư 40/2021/TT-BTC)." },
+      { "id": "other", "label": "Hoạt động kinh doanh khác", "vatRate": 0.02, "pitRate": 0.01, "vatReductionEligible": true }
+    ]
+  },
+  "landTax": {
+    "effective": "Luật 48/2010/QH12, đang có hiệu lực năm 2026",
+    "sourceKeys": ["luatDat", "tt153", "hanNopDat"],
+    "residentialTiers": [
+      { "level": 1, "label": "Diện tích trong hạn mức", "upToQuotaMultiple": 1, "rate": 0.0003 },
+      { "level": 2, "label": "Phần diện tích vượt không quá 3 lần hạn mức", "upToQuotaMultiple": 3, "rate": 0.0007 },
+      { "level": 3, "label": "Phần diện tích vượt trên 3 lần hạn mức", "upToQuotaMultiple": null, "rate": 0.0015 }
+    ],
+    "flatTypes": [
+      { "id": "apartment", "label": "Nhà chung cư, nhà nhiều tầng nhiều hộ ở", "rate": 0.0003 },
+      { "id": "business", "label": "Đất sản xuất, kinh doanh phi nông nghiệp", "rate": 0.0003 },
+      { "id": "misuse", "label": "Đất sử dụng không đúng mục đích, chưa sử dụng theo đúng quy định", "rate": 0.0015 },
+      { "id": "encroached", "label": "Đất lấn, chiếm", "rate": 0.002 }
+    ],
+    "annualDeadline": "31/10 hằng năm (năm 2026: 02/11/2026 do 31/10 là thứ Bảy)"
+  },
+  "registrationFee": {
+    "effective": "Nghị định 10/2022/NĐ-CP đã sửa đổi, đang áp dụng năm 2026",
+    "sourceKeys": ["nd10", "nd175", "nd51", "nd202"],
+    "realEstateRate": 0.005,
+    "motorbike": { "firstRate": 0.02, "subsequentRate": 0.01 },
+    "car": {
+      "generalRate": 0.02,
+      "subsequentRate": 0.02,
+      "passengerUpTo9FirstRate": 0.10,
+      "passengerMaxLocalIncrease": 0.5,
+      "localFirstRateOptions": [
+        { "rate": 0.10, "label": "10% — mức chung của Chính phủ (đa số tỉnh, thành)" },
+        { "rate": 0.11, "label": "11% — địa phương có nghị quyết HĐND quy định 11%" },
+        { "rate": 0.12, "label": "12% — Hà Nội, Hải Phòng, Quảng Ninh và địa phương quy định 12%" }
+      ],
+      "pickupVanFactor": 0.6,
+      "batteryElectricFirstRate": 0,
+      "batteryElectricZeroThrough": "2030-12-31"
+    }
+  },
+  "cit": {
+    "effective": "Luật 67/2025/QH15 (từ 01/10/2025) và các chính sách giảm thuế năm 2026–2027",
+    "sourceKeys": ["luatTndn", "nd141", "nq43", "nd398"],
+    "standardRate": 0.20,
+    "smallBusinessRates": [
+      { "upToRevenue": 3000000000, "rate": 0.15, "label": "Tổng doanh thu năm không quá 3 tỷ đồng" },
+      { "upToRevenue": 50000000000, "rate": 0.17, "label": "Tổng doanh thu năm trên 3 tỷ đến 50 tỷ đồng" }
+    ],
+    "exemptRevenueThreshold": 1000000000,
+    "reduction": { "percentOff": 30, "maxRevenue": 10000000000, "years": [2026, 2027] },
+    "incentiveRates": [
+      { "id": "none", "label": "Không hưởng ưu đãi thuế suất", "rate": null },
+      { "id": "i10", "label": "Ưu đãi 10% (dự án ngành nghề đặc biệt ưu đãi, địa bàn đặc biệt khó khăn, khu công nghệ cao...)", "rate": 0.10 },
+      { "id": "i15", "label": "Ưu đãi 15% (trồng trọt, chăn nuôi, chế biến nông, lâm, thủy sản ngoài địa bàn ưu đãi)", "rate": 0.15 },
+      { "id": "i17", "label": "Ưu đãi 17% (dự án ngành nghề ưu đãi, địa bàn khó khăn, khu kinh tế, quỹ tín dụng nhân dân...)", "rate": 0.17 }
+    ]
+  },
+  "lateInterest": { "dailyRate": 0.0003, "sourceKeys": ["luatQlt"] },
+  "lookup": {
+    "lateFilingFines": {
+      "sourceKeys": ["nd310"],
+      "note": "Mức phạt tiền dưới đây áp dụng với tổ chức; cá nhân, hộ kinh doanh, hộ gia đình bị phạt bằng 1/2 mức này (Điều 7 Nghị định 125/2020/NĐ-CP).",
+      "rows": [
+        { "behavior": "Nộp hồ sơ khai thuế quá hạn 1–5 ngày và có tình tiết giảm nhẹ", "fine": "Phạt cảnh cáo" },
+        { "behavior": "Nộp quá hạn 1–30 ngày (trừ trường hợp trên)", "fine": "2.000.000 – 5.000.000 đồng" },
+        { "behavior": "Nộp quá hạn 31–60 ngày", "fine": "5.000.000 – 8.000.000 đồng" },
+        { "behavior": "Nộp quá hạn 61–90 ngày; hoặc từ 91 ngày trở lên nhưng không phát sinh số thuế phải nộp; không nộp hồ sơ nhưng không phát sinh thuế", "fine": "8.000.000 – 15.000.000 đồng" },
+        { "behavior": "Nộp quá hạn trên 90 ngày, có phát sinh số thuế phải nộp và đã nộp đủ tiền thuế, tiền chậm nộp trước khi bị kiểm tra", "fine": "15.000.000 – 25.000.000 đồng (không vượt số thuế phát sinh, không thấp hơn mức trung bình khung 8–15 triệu)" }
+      ]
+    },
+    "deadlines": {
+      "sourceKeys": ["luatQlt", "nd68", "hanNopDat"],
+      "rows": [
+        { "item": "Khai thuế theo tháng (GTGT, TNCN khấu trừ...)", "deadline": "Chậm nhất ngày 20 của tháng tiếp theo" },
+        { "item": "Khai thuế theo quý (kể cả hộ kinh doanh có doanh thu trên 1 tỷ đồng/năm)", "deadline": "Chậm nhất ngày cuối cùng của tháng đầu quý tiếp theo" },
+        { "item": "Quyết toán thuế TNCN, TNDN theo năm", "deadline": "Chậm nhất ngày cuối cùng của tháng thứ 3 kể từ khi kết thúc năm (31/3)" },
+        { "item": "Hộ kinh doanh doanh thu từ 1 tỷ đồng/năm trở xuống: thông báo doanh thu thực tế", "deadline": "Chậm nhất 31/01 của năm tiếp theo" },
+        { "item": "Tạm nộp thuế TNDN theo quý", "deadline": "Chậm nhất ngày cuối cùng của tháng đầu quý tiếp theo" },
+        { "item": "Thuế sử dụng đất phi nông nghiệp", "deadline": "Chậm nhất 31/10 hằng năm (năm 2026: 02/11/2026); lần đầu: 30 ngày kể từ ngày ban hành thông báo nộp thuế" },
+        { "item": "Thời hạn nộp tiền thuế (trường hợp tự tính thuế)", "deadline": "Chậm nhất ngày cuối cùng của thời hạn nộp hồ sơ khai thuế" },
+        { "item": "Hạn rơi vào ngày nghỉ", "deadline": "Tính sang ngày làm việc tiếp theo" }
+      ]
+    }
+  }
+}
