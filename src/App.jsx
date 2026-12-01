@@ -28,7 +28,7 @@ function Layout({ children }) {
       </header>
       <main className="mx-auto w-full min-w-0 max-w-6xl flex-1 px-3 py-4">{children}</main>
       <footer className="border-t border-slate-200 bg-white px-3 py-4 text-center text-sm text-slate-600">
-        <p>{COPYRIGHT}</p>
+        <p>{COPYRIGHT} Liên hệ: <a href="mailto:lienhe@vhphuoc.io.vn">lienhe@vhphuoc.io.vn</a></p>
         <p className="mt-1 text-xs text-slate-500">{APP_NAME} · Phiên bản {APP_VERSION} · Kết quả chỉ mang tính tham khảo.</p>
       </footer>
     </div>
