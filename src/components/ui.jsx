@@ -112,8 +112,8 @@ export function Result({ result, title, path, input }) {
         <h2 className="mb-3 text-lg font-semibold text-slate-900">Kết quả</h2>
         <dl className="grid gap-2 sm:grid-cols-2">
           {result.summary.map((s) => (
-            <div key={s.label} className={`rounded-lg p-3 ${s.main ? 'bg-emerald-700 text-white sm:col-span-2' : s.good ? 'bg-emerald-50' : 'bg-slate-50'}`}>
-              <dt className={`text-sm ${s.main ? 'text-emerald-100' : 'text-slate-600'}`}>{s.label}</dt>
+            <div key={s.label} className={`rounded-lg p-3 ${s.main ? `${s.warn ? 'bg-rose-700' : 'bg-emerald-700'} text-white sm:col-span-2` : s.good ? 'bg-emerald-50' : 'bg-slate-50'}`}>
+              <dt className={`text-sm ${s.main ? 'text-white/85' : 'text-slate-600'}`}>{s.label}</dt>
               <dd className={`font-semibold ${s.main ? 'text-2xl' : 'text-lg'}`} data-testid={s.main ? 'main-result' : undefined}>{s.text ?? vnd(s.value)}</dd>
             </div>
           ))}

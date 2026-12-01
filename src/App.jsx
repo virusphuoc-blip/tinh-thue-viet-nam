@@ -3,6 +3,7 @@ import { NAV } from './nav.js'
 import { APP_NAME, APP_VERSION, COPYRIGHT } from './version.js'
 import Home from './pages/Home.jsx'
 import Pit from './pages/Pit.jsx'
+import PitRefund from './pages/PitRefund.jsx'
 import Household from './pages/Household.jsx'
 import Land from './pages/Land.jsx'
 import Fee from './pages/Fee.jsx'
@@ -42,6 +43,7 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/thue-tncn" element={<Pit />} />
+          <Route path="/hoan-thue-tncn" element={<PitRefund />} />
           <Route path="/thue-ho-kinh-doanh" element={<Household />} />
           <Route path="/thue-dat" element={<Land />} />
           <Route path="/le-phi-truoc-ba" element={<Fee />} />

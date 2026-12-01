@@ -103,6 +103,42 @@ export function calcPIT(input, cfg = config) {
   }
 }
 
+/* ---------- Hoàn thuế TNCN (quyết toán năm) ---------- */
+export function calcPITRefund(input, cfg = config) {
+  const monthly = input.incomeMode === 'month'
+  const entered = Number(input.gross) || 0
+  const gross = monthly ? entered * 12 : entered
+  const paid = Math.max(0, Number(input.taxPaid) || 0)
+  // Dùng lại đúng phép tính thuế TNCN theo năm để số liệu khớp với máy tính TNCN.
+  const base = calcPIT({ ...input, mode: 'year', gross }, cfg)
+  const tax = base.values.tax
+  const diff = paid - tax
+  const steps = [
+    { label: 'Tổng thu nhập chịu thuế cả năm', formula: monthly ? `${num(entered)} × 12 tháng` : 'Theo số người dùng nhập', value: gross },
+    ...base.steps,
+    { label: 'Thuế TNCN phải nộp cả năm', formula: 'Tổng thuế của các bậc trong biểu lũy tiến từng phần (xem bảng bên dưới)', value: tax, strong: true },
+    { label: 'Số thuế đã tạm nộp, đã khấu trừ trong năm', formula: 'Theo chứng từ khấu trừ thuế / thư xác nhận thu nhập', value: paid },
+    diff >= 0
+      ? { label: diff > 0 ? 'Số thuế nộp thừa — được hoàn' : 'Đã nộp đủ, không phải nộp thêm', formula: `${num(paid)} − ${num(tax)}`, value: diff, strong: true }
+      : { label: 'Số thuế còn thiếu — phải nộp thêm', formula: `${num(tax)} − ${num(paid)}`, value: -diff, strong: true },
+  ]
+  return {
+    type: 'pit-refund',
+    steps,
+    table: base.table,
+    summary: [
+      { label: 'Tổng thu nhập năm', value: gross },
+      { label: 'Thu nhập tính thuế', value: base.values.taxable },
+      { label: 'Thuế TNCN phải nộp cả năm', value: tax },
+      { label: 'Số thuế đã tạm nộp, khấu trừ', value: paid },
+      diff >= 0
+        ? { label: diff > 0 ? 'SỐ TIỀN ĐƯỢC HOÀN' : 'ĐÃ NỘP ĐỦ — KHÔNG HOÀN, KHÔNG NỘP THÊM', value: diff, main: true }
+        : { label: 'SỐ PHẢI NỘP THÊM', value: -diff, main: true, warn: true },
+    ],
+    values: { ...base.values, gross, paid, refund: Math.max(0, diff), payMore: Math.max(0, -diff) },
+  }
+}
+
 /* ---------- Hộ kinh doanh, cá nhân kinh doanh ---------- */
 export function calcHousehold(input, cfg = config) {
   const c = cfg.household

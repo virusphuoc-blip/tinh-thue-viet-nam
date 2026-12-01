@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { calcPIT, calcHousehold, calcLandTax, calcRegistrationFee, calcCIT, calcLateInterest } from './calc.js'
+import { calcPIT, calcPITRefund, calcHousehold, calcLandTax, calcRegistrationFee, calcCIT, calcLateInterest } from './calc.js'
 
 describe('TNCN tiền lương', () => {
   it('30 triệu/tháng, 1 NPT, vùng I, từ 7/2026', () => {
@@ -117,3 +117,33 @@ describe('Thuế TNDN', () => {
 })
 
 it('tiền chậm nộp 0,03%/ngày', () => expect(calcLateInterest(10000000, 30)).toBe(90000))
+
+describe('Hoàn thuế TNCN', () => {
+  const base = { incomeMode: 'year', gross: 600000000, dependents: 2, insuranceMode: 'none' }
+  it('nộp thừa → được hoàn', () => {
+    // thuế cả năm 20.520.000; đã khấu trừ 30.000.000 → hoàn 9.480.000
+    const r = calcPITRefund({ ...base, taxPaid: 30000000 })
+    expect(r.values.tax).toBe(20520000)
+    expect(r.values.refund).toBe(9480000)
+    expect(r.values.payMore).toBe(0)
+  })
+  it('nộp thiếu → phải nộp thêm', () => {
+    const r = calcPITRefund({ ...base, taxPaid: 15000000 })
+    expect(r.values.refund).toBe(0)
+    expect(r.values.payMore).toBe(5520000)
+  })
+  it('khớp với máy tính TNCN theo năm, kể cả khi nhập theo tháng và tự tính bảo hiểm', () => {
+    const common = { dependents: 1, region: 'I', insuranceMode: 'auto', otherDeduction: 5000000 }
+    const pit = calcPIT({ ...common, mode: 'year', gross: 480000000 })
+    const refund = calcPITRefund({ ...common, incomeMode: 'month', gross: 40000000, taxPaid: 0 })
+    expect(refund.values.tax).toBe(pit.values.tax)
+    expect(refund.values.taxable).toBe(pit.values.taxable)
+    expect(refund.values.payMore).toBe(pit.values.tax)
+  })
+  it('bảo hiểm tự nhập', () => {
+    // 360tr − 37,8tr − 186tr = 136,2tr → 6tr + 1,62tr = 7,62tr
+    const r = calcPITRefund({ incomeMode: 'year', gross: 360000000, dependents: 0, insuranceMode: 'manual', insuranceManual: 37800000, taxPaid: 10000000 })
+    expect(r.values.tax).toBe(7620000)
+    expect(r.values.refund).toBe(2380000)
+  })
+})

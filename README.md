@@ -5,6 +5,7 @@ Web app công khai, miễn phí, giúp người dân Việt Nam tra cứu và t�
 ## Tính năng
 
 - **Thuế TNCN từ tiền lương, tiền công**: biểu lũy tiến 5 bậc, giảm trừ gia cảnh, bảo hiểm bắt buộc, theo tháng hoặc theo năm.
+- **Hoàn thuế TNCN**: quyết toán cả năm, so số thuế phải nộp với số đã tạm nộp/khấu trừ để ra số được hoàn hoặc phải nộp thêm (dùng chung logic với máy tính TNCN).
 - **Thuế hộ kinh doanh, cá nhân kinh doanh**: thuế GTGT + TNCN theo ngành nghề, ngưỡng doanh thu 1 tỷ đồng/năm.
 - **Thuế sử dụng đất phi nông nghiệp**: đất ở lũy tiến 3 bậc theo hạn mức, chung cư, đất kinh doanh.
 - **Lệ phí trước bạ**: xe máy, ô tô, nhà đất.
